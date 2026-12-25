@@ -12,9 +12,15 @@ Put photos in `Dataset/5_photos_for_testing` and run:
 
 Photos with boxes are saved to `results/`.
 
+To miss fewer vehicles, add `--accurate`. It uses Grounding DINO instead of the YOLO model, takes about a second per photo and needs the model in `models/auto_labeling` (about 900 MB, not in this repository).
+
+```
+.venv/bin/python scripts/5_find_vehicles.py --accurate
+```
+
 Labels:
 
-- `Military vehicle` - tanks, IFVs and artillery, found by `v2_new_military_vehicle.pt`
+- `Military vehicle` - tanks, IFVs and artillery, found by `v2_new_military_vehicle.pt`, or by Grounding DINO with `--accurate`
 - `Person`, `Aircraft` - found by the base YOLO model, not trained on this dataset. Very small people are usually missed.
 
 ## Training
