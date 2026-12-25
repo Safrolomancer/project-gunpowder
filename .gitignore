@@ -1,0 +1,35 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# System and editor files
+.DS_Store
+.vscode/
+.idea/
+
+# Secrets
+.env
+
+# Photos (some are stock images)
+Dataset/1_photos_original/
+Dataset/3_labels_v2_auto/previews/
+Dataset/5_photos_for_testing/
+
+# Made by scripts
+Dataset/4_training_set/
+training_history/
+results/*
+!results/model_comparison.csv
+
+# Old files
+archive/
+
+# Grounding DINO, ~900 MB
+models/auto_labeling/
+
+# Weights
+*.pt
+!models/start_yolo11n.pt
+!models/v1_old_tank.pt
+!models/v2_new_military_vehicle.pt
